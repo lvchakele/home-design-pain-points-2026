@@ -1,6 +1,8 @@
 # What 13,900 Reddit Posts Reveal About Real-World Home Design Dilemmas (2026 Open Dataset Study)
 
-**Study Window:** October 28, 2026 – December 17, 2026 | **Sample Size:** 13,900 collected posts (12,512 valid semantic posts) & 12,152 comments across 85 home-design & renovation subreddits | **Maintainer:** [Roomture](https://roomture.com)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25522259.svg)](https://doi.org/10.5281/zenodo.25522259)
+
+**Study Window:** October 28, 2026 – December 17, 2026 | **Sample Size:** 13,900 collected posts (12,512 valid semantic posts) & 12,152 comments across 85 home-design & renovation subreddits | **Maintainer:** [Roomture](https://roomture.com) | **Archived DOI:** [10.5281/zenodo.25522259](https://doi.org/10.5281/zenodo.25522259) ([Zenodo Record](https://zenodo.org/records/25522259))
 
 > **TL;DR (Key Findings)**
 > - Across **12,512 valid home-design posts** from **85 Reddit communities**, **Space Layout & Furniture Placement** is the **#1 specific renovation/decorating topic (11.0%, n=1,377)**—ahead of DIY/flooring (8.9%), paint color (6.8%), bathroom remodels (6.8%), and kitchens (6.2%).
